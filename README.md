@@ -10,7 +10,4 @@ raymp:plug {
     windowId = "<You Template Window ID>",
     name = "lyricaly"
 }
-
-```
-```
 ```
